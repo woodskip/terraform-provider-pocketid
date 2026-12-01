@@ -1,0 +1,28 @@
+# Provider binary
+terraform-provider-pocketid
+dist/
+
+# Local Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Local secrets
+.env
+
+# Go
+*.test
+*.out
+
+# Local notes and agent tooling. Kept on disk, not published.
+# Shared agent instructions belong in a tracked AGENTS.md.
+.local/
+CLAUDE.local.md
+.agents/
+skills-lock.json
+
+# Python bytecode
+__pycache__/
